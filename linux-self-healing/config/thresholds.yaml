@@ -1,0 +1,18 @@
+cpu:
+  warning: 80
+  critical: 90
+
+memory:
+  warning: 80
+  critical: 90
+
+disk:
+  warning: 80
+  critical: 95
+
+disk_path: "/"
+
+services:
+  - ssh
+  - cron
+
